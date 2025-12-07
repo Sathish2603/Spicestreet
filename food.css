@@ -1,0 +1,222 @@
+@import url('https://fonts.googleapis.com/css2?family=Amiko:wght@400;600;700&family=Aref+Ruqaa:wght@400;700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+* {
+    margin: 0px;
+    padding: 0px;
+}
+
+body {
+    font-family: "Amiko", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    width: 100%;
+    background: linear-gradient(to bottom, #F2D184, #A6723A);
+}
+
+.head {
+    background: linear-gradient(to bottom, #E6C28B, #A67844);
+}
+
+h1 {
+    padding: 10px;
+    text-align: center;
+    font-size: 80px;
+    color: #343434;
+}
+
+.head p {
+    padding-bottom: 20px;
+    text-align: center;
+}
+
+.ambience {
+    display: flex;
+    justify-content: center;
+}
+
+div img {
+    padding: 25px;
+    width: 1000px;
+    height: 450px;
+}
+
+.images {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    margin: 20px;
+
+}
+
+.i1 img {
+    width: 240px;
+    height: 150px;
+}
+
+.img1 {
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid black;
+    width: 290px;
+    text-align: center;
+    border-radius: 5px;
+    margin: 1px;
+    background: linear-gradient(to bottom, #E6C28B, #A67844);
+}
+
+.img1 a,
+.img1 p {
+    padding: 5px;
+}
+
+.img2 img {
+    width: 240px;
+    height: 150px;
+}
+
+.img2 {
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid black;
+    width: 290px;
+    text-align: center;
+    border-radius: 5px;
+    margin: 1px;
+    background: linear-gradient(to bottom, #E6C28B, #A67844);
+}
+
+.img2 a,
+p {
+    padding: 5px;
+}
+
+.img3 img {
+    width: 240px;
+    height: 150px;
+}
+
+.img3 {
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid black;
+    width: 290px;
+    text-align: center;
+    border-radius: 5px;
+    margin: 1px;
+    background: linear-gradient(to bottom, #E6C28B, #A67844);
+}
+
+.img3 a,
+p {
+    padding: 5px;
+}
+
+.img4 img {
+    width: 240px;
+    height: 150px;
+}
+
+.img4 {
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid black;
+    width: 290px;
+    text-align: center;
+    border-radius: 5px;
+    margin: 1px;
+    background: linear-gradient(to bottom, #E6C28B, #A67844);
+}
+
+.img4 a,
+p {
+    padding: 5px;
+}
+
+.img5 img {
+    width: 240px;
+    height: 150px;
+}
+
+.img5 {
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid black;
+    width: 290px;
+    text-align: center;
+    border-radius: 5px;
+    margin: 1px;
+    background: linear-gradient(to bottom, #E6C28B, #A67844);
+}
+
+.img5 a,
+p {
+    padding: 5px;
+}
+
+.gradient {
+    background: linear-gradient(to bottom, #E6C28B, #A67844);
+    /*background: linear-gradient(to bottom, #353839, #000000);*/
+}
+
+.lg a {
+    font-size: 100px;
+    text-decoration: dashed;
+    color: #343434;
+    padding: 10px;
+}
+
+.ul ul {
+    list-style: none;
+    padding: 40px;
+}
+
+ul li {
+    line-height: 50px;
+}
+
+ul li::before {
+    content: "🍕";
+}
+
+ul a {
+    color: #343434;
+}
+
+.footer ul {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    padding: 30px;
+    background: linear-gradient(to bottom, #F2D184, #A6723A);
+
+}
+
+.footer ul li {
+    list-style: none;
+    font-size: 25px;
+
+}
+
+.footer ul li a {
+    text-decoration: none;
+    color: #343434;
+}
+
+.footer ul li::before {
+    content: "";
+}
